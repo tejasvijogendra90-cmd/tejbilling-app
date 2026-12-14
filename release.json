@@ -1,0 +1,73 @@
+{
+ "v": "2026-12-18",
+ "date": "2026-12-18",
+ "data": 1,
+ "hi": [
+  "मदद का नया ईमेल: support@tejsoftware.com। \"ईमेल से मदद\", \"राय दें\" और \"समस्या ईमेल करें\" अब इसी पते पर मेल बनाते हैं। पुराने पते पर भेजी मेल भी मिलती रहेगी।"
+ ],
+ "en": [
+  "New support email: support@tejsoftware.com. \"Email support\", \"Feedback\" and \"Email a problem\" now write to this address. Mail sent to the old address still reaches us."
+ ],
+ "files": [
+  {
+   "p": "index.html",
+   "size": 1504098,
+   "sha": "013d6ed979ce8266bee771372dbcb353b3e10c888bbf6aa199e486bb77f99af9"
+  },
+  {
+   "p": "manifest.json",
+   "size": 473,
+   "sha": "377e1716e625bcac246260215aa8b6b0129787159259ecd0346c213824e92809"
+  },
+  {
+   "p": "icon-192.png",
+   "size": 15342,
+   "sha": "6318259739acd56f06a6646a610b232de16876891b8f9085ab4a54f76ee7de70"
+  },
+  {
+   "p": "icon-512.png",
+   "size": 74688,
+   "sha": "919f8bf8279cf44545a7f0e15b4c5e7b5ffb7e36cedd5614ed86eecb97270cab"
+  },
+  {
+   "p": "qrcode.js",
+   "size": 56694,
+   "sha": "18ae399f81182bc9de916e9c77b195df20cc58d6f2d55a62b085a299f1bf1780"
+  },
+  {
+   "p": "xlsx.full.min.js",
+   "size": 951904,
+   "sha": "cc015130aa8521e7f088f88898eba949ccdcbfb38df0bd129b44b7273c3a6f41"
+  },
+  {
+   "p": "pdf.min.js",
+   "size": 327044,
+   "sha": "895c72c332dbd608a07ae54003e5e42741c566ade52ddbd2a00c8e57ffa35d9d"
+  },
+  {
+   "p": "pdf.worker.min.js",
+   "size": 1360964,
+   "sha": "a7cf858ab0bbe21a00ef438c24a4ef5833c3d05935a294382c8d0773a8958f50"
+  },
+  {
+   "p": "guide-pc-hi.pdf",
+   "size": 3178126,
+   "sha": "a1ff831b3258ee51ec62a2ed1faba43b09f3732c7e95e9f7bd15daf615c0903a"
+  },
+  {
+   "p": "guide-pc-en.pdf",
+   "size": 3046339,
+   "sha": "903b5ef04d16909e5e5560d53a9db431046a74225d7016b194f47a717b2293f4"
+  },
+  {
+   "p": "privacy-policy.html",
+   "size": 3619,
+   "sha": "fac829d9f2cb08529a89947e7a4edb52ce660b1ea7e91fc0bbfb2b24d91137e3"
+  },
+  {
+   "p": "terms.html",
+   "size": 2295,
+   "sha": "dfb850adcf6d2283a94c372b13f50e360e8fdb1f8aacb889ef0ae0f981456537"
+  }
+ ]
+}
