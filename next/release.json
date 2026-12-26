@@ -1,0 +1,84 @@
+{
+ "v": "2027-01-05",
+ "show": "1.1.7",
+ "date": "2026-12-26",
+ "data": 1,
+ "hi": [
+  "कंपनी का नाम और logo अब साफ़ दिखता है: \"A product by REJOTEJ SOFTWARE\"। यह स्वागत, लॉगिन, PIN और मदद के पन्ने पर है। संपर्क, शर्तों और दोनों नीतियों में भी कंपनी का नाम पहले और मालिक का नाम उसके बाद है। नियम वही हैं। आपके बिल पर कुछ नहीं जुड़ा।"
+ ],
+ "en": [
+  "The company's name and logo now show clearly: \"A product by REJOTEJ SOFTWARE\". They are on the welcome, login, PIN and Help screens. The contact page, the terms and both policies also give the company's name first and the owner's name after it. The rules are the same. Nothing is added to your bills."
+ ],
+ "files": [
+  {
+   "p": "index.html",
+   "size": 1794063,
+   "sha": "73a506ab0447f661b4da1d09f2dc82a8b84f239d1cf7d9a861d6ff6e84337ebe"
+  },
+  {
+   "p": "manifest.json",
+   "size": 869,
+   "sha": "2cac6391e2997fd41e79367fec827aa283aec86dfd5301378388fd68243c05e2"
+  },
+  {
+   "p": "icon-192.png",
+   "size": 23225,
+   "sha": "86bbbf28ad0ecd0c055275be5baf1e2383ba509caf8082d6b7a49f2964945d00"
+  },
+  {
+   "p": "icon-512.png",
+   "size": 91666,
+   "sha": "84d3e6ebccc585afc52e6eb9936e9db8ff9d6ade4eadd133e11d06b7fe6a9cd7"
+  },
+  {
+   "p": "qrcode.js",
+   "size": 56694,
+   "sha": "18ae399f81182bc9de916e9c77b195df20cc58d6f2d55a62b085a299f1bf1780"
+  },
+  {
+   "p": "xlsx.full.min.js",
+   "size": 951904,
+   "sha": "cc015130aa8521e7f088f88898eba949ccdcbfb38df0bd129b44b7273c3a6f41"
+  },
+  {
+   "p": "pdf.min.js",
+   "size": 327044,
+   "sha": "895c72c332dbd608a07ae54003e5e42741c566ade52ddbd2a00c8e57ffa35d9d"
+  },
+  {
+   "p": "pdf.worker.min.js",
+   "size": 1360964,
+   "sha": "a7cf858ab0bbe21a00ef438c24a4ef5833c3d05935a294382c8d0773a8958f50"
+  },
+  {
+   "p": "guide-pc-hi.pdf",
+   "size": 3460074,
+   "sha": "5b54fb7fb3efd78f114b448aaa1667eaa4a672647407cb21e7271b4341bf6d0e"
+  },
+  {
+   "p": "guide-pc-en.pdf",
+   "size": 3320072,
+   "sha": "35d47a156823e93a4987d6f3055ea00173db39f7c5bb453a1d98457286956bd9"
+  },
+  {
+   "p": "privacy-policy.html",
+   "size": 13414,
+   "sha": "0c9dd58e7f94dbbf9f847955041b420d879264572bd4babe5839ee5d4e104ad3"
+  },
+  {
+   "p": "terms.html",
+   "size": 18364,
+   "sha": "cc2bc8d734cc9f928e00b8fffd5209fdbdc466d5766266ac950e77c243bc5320"
+  },
+  {
+   "p": "refund-policy.html",
+   "size": 5486,
+   "sha": "e9686dc04a1cecf4ec89177e15b50c2c9b68588d57ddfeab230977090f7e6944"
+  },
+  {
+   "p": "contact.html",
+   "size": 3339,
+   "sha": "2e208ea3e4c24df3864a985caa7dd8531a9e8571c5cbf64d0f1817b953d05c34"
+  }
+ ]
+}
